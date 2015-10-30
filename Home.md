@@ -23,9 +23,10 @@ x,y,z,t,foo = rg.variables('foo').tregion('y=-32.1:45.3','x=2.0:14.3','t=128 day
 # Return class ? No longer a thin layer 
 foo = rg.variables('foo').MRegion('y=-32.1:45.3','x=2.0:14.3','t=128 days')
 
-# Spatial operations
-foo.xaverage() #?
-foo.average('x=...') #?
+# Spatial operations such as averaging should be at a higher level 
+# We can however provide all of the necessary grid information 
+
+fooType= rg.variables('foo').regionType('-32.1:45.3','2.0:14.3','2013-08-13 12:32') #?
 
 # Interpretting meta-data
 foo = rg.variables('foo').regioninfo() # Summarize everything you need to know about the coordinate systems
