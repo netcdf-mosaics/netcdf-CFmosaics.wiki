@@ -27,5 +27,6 @@ foo = rg.variables('foo').MRegion('y=-32.1:45.3','x=2.0:14.3','t=128 days')
 foo.xaverage() #?
 foo.average('x=...') #?
 
+# Interpretting meta-data
 foo = rg.variables('foo').regioninfo() # Summarize everything you need to know about the coordinate systems
 ```
